@@ -1,0 +1,10 @@
+node_modules
+.pnpm-store
+.vscode
+.DS_Store
+.env
+.env.*
+dist
+apps/**/dist
+apps/**/.env
+apps/**/.env.*

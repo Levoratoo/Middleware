@@ -1,0 +1,128 @@
+2026-03-05T11:35:44: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:35:44: :: Created by npm, please don't edit manually.
+2026-03-05T11:35:44: ^
+2026-03-05T11:35:44: 
+2026-03-05T11:35:44: SyntaxError: Unexpected token ':'
+2026-03-05T11:35:44:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:35:44:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:35:44:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:35:44:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:35:44:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:35:44:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:35:44:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:35:44:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:35:44:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:35:44: 
+2026-03-05T11:35:44: Node.js v24.13.0
+2026-03-05T11:35:50: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:35:50: :: Created by npm, please don't edit manually.
+2026-03-05T11:35:50: ^
+2026-03-05T11:35:50: 
+2026-03-05T11:35:50: SyntaxError: Unexpected token ':'
+2026-03-05T11:35:50:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:35:50:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:35:50:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:35:50:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:35:50:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:35:50:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:35:50:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:35:50:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:35:50:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:35:50: 
+2026-03-05T11:35:50: Node.js v24.13.0
+2026-03-05T11:35:55: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:35:55: :: Created by npm, please don't edit manually.
+2026-03-05T11:35:55: ^
+2026-03-05T11:35:55: 
+2026-03-05T11:35:55: SyntaxError: Unexpected token ':'
+2026-03-05T11:35:55:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:35:55:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:35:55:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:35:55:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:35:55:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:35:55:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:35:55:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:35:55:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:35:55:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:35:55: 
+2026-03-05T11:35:55: Node.js v24.13.0
+2026-03-05T11:36:00: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:36:00: :: Created by npm, please don't edit manually.
+2026-03-05T11:36:00: ^
+2026-03-05T11:36:00: 
+2026-03-05T11:36:00: SyntaxError: Unexpected token ':'
+2026-03-05T11:36:00:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:36:00:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:36:00:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:36:00:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:36:00:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:36:00:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:36:00:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:36:00:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:36:00:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:36:00: 
+2026-03-05T11:36:00: Node.js v24.13.0
+2026-03-05T11:36:06: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:36:06: :: Created by npm, please don't edit manually.
+2026-03-05T11:36:06: ^
+2026-03-05T11:36:06: 
+2026-03-05T11:36:06: SyntaxError: Unexpected token ':'
+2026-03-05T11:36:06:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:36:06:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:36:06:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:36:06:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:36:06:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:36:06:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:36:06:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:36:06:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:36:06:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:36:06: 
+2026-03-05T11:36:06: Node.js v24.13.0
+2026-03-05T11:36:11: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:36:11: :: Created by npm, please don't edit manually.
+2026-03-05T11:36:11: ^
+2026-03-05T11:36:11: 
+2026-03-05T11:36:11: SyntaxError: Unexpected token ':'
+2026-03-05T11:36:11:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:36:11:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:36:11:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:36:11:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:36:11:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:36:11:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:36:11:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:36:11:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:36:11:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:36:11: 
+2026-03-05T11:36:11: Node.js v24.13.0
+2026-03-05T11:36:16: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:36:16: :: Created by npm, please don't edit manually.
+2026-03-05T11:36:16: ^
+2026-03-05T11:36:16: 
+2026-03-05T11:36:16: SyntaxError: Unexpected token ':'
+2026-03-05T11:36:16:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:36:16:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:36:16:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:36:16:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:36:16:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:36:16:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:36:16:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:36:16:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:36:16:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:36:16: 
+2026-03-05T11:36:16: Node.js v24.13.0
+2026-03-05T11:36:21: C:\PROGRAM FILES\NODEJS\NPM.CMD:1
+2026-03-05T11:36:21: :: Created by npm, please don't edit manually.
+2026-03-05T11:36:21: ^
+2026-03-05T11:36:21: 
+2026-03-05T11:36:21: SyntaxError: Unexpected token ':'
+2026-03-05T11:36:21:     at wrapSafe (node:internal/modules/cjs/loader:1692:18)
+2026-03-05T11:36:21:     at Module._compile (node:internal/modules/cjs/loader:1735:20)
+2026-03-05T11:36:21:     at Object..js (node:internal/modules/cjs/loader:1893:10)
+2026-03-05T11:36:21:     at Module.load (node:internal/modules/cjs/loader:1481:32)
+2026-03-05T11:36:21:     at Module._load (node:internal/modules/cjs/loader:1300:12)
+2026-03-05T11:36:21:     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-03-05T11:36:21:     at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+2026-03-05T11:36:21:     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+2026-03-05T11:36:21:     at node:internal/main/run_main_module:33:47
+2026-03-05T11:36:21: 
+2026-03-05T11:36:21: Node.js v24.13.0

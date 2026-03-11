@@ -1,0 +1,13 @@
+{
+  "name": "metrics-imports-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c blue,green \"set PORT=3008&& npm --prefix apps/api run dev\" \"npm --prefix apps/web run dev -- --host 0.0.0.0 --port 3007 --strictPort\"",
+    "build": "npm --prefix apps/web run build && npm --prefix apps/api run build",
+    "start": "set SERVE_WEB=true&& set PORT=3008&& npm --prefix apps/api run start",
+    "lint": "npm --prefix apps/api run lint && npm --prefix apps/web run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

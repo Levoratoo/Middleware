@@ -1,0 +1,2 @@
+2026-03-05T11:37:16: {"level":30,"time":1772721436179,"pid":27896,"hostname":"vm-desenvolvW11","msg":"Server listening at http://0.0.0.0:3008"}
+2026-03-05T11:37:16: {"level":30,"time":1772721436180,"pid":27896,"hostname":"vm-desenvolvW11","host":"0.0.0.0","port":3008,"serveWeb":true,"webDistDirResolved":"C:\\Users\\pedro.levorato\\Documents\\Mid. Novo\\apps\\web\\dist","webDistExists":true,"msg":"server_started"}
