@@ -55,6 +55,7 @@ pnpm start
 ## Web
 - Dev (Vite): `http://192.168.1.104:3007/`
 - Variavel: `VITE_API_URL` (ex: `http://localhost:3000`)
+- Variavel: `VITE_DEMO_MODE` (`true` para vitrine com dados fake, `false` para forcar API real)
 
 ## API
 - Acesso: `http://192.168.1.104:3000`

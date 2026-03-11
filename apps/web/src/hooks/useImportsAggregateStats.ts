@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { getApiUrl } from "../lib/api";
+import { fetchList } from "../lib/api";
 import { parseMetricsReturn } from "../lib/metricsReturn";
 import { normalizeErrorMessage } from "../lib/normalizeErrorMessage";
 import { extractMsg } from "../lib/metricsXml";
@@ -31,15 +31,6 @@ type AggregateState = {
 
 const CONCURRENCY = 2;
 const MAX_ROWS_PER_TYPE = 200;
-
-function buildQuery(params: Record<string, string | number | undefined>) {
-  const search = new URLSearchParams();
-  Object.entries(params).forEach(([key, value]) => {
-    if (value === undefined || value === "") return;
-    search.set(key, String(value));
-  });
-  return search.toString();
-}
 
 export function useImportsAggregateStats(filters: Filters) {
   const cacheRef = useRef(new Map<string, AggregateState>());
@@ -110,13 +101,11 @@ export function useImportsAggregateStats(filters: Filters) {
         xmlData: filters.xmlData
       };
 
-      const apiUrl = getApiUrl();
-      const firstQuery = buildQuery({ ...baseParams, page: 1 });
-      const firstRes = await fetch(`${apiUrl}/imports?${firstQuery}`, {
+      const firstJson = await fetchList({
+        ...baseParams,
+        page: 1,
         signal: abortRef.current.signal
       });
-      if (!firstRes.ok) throw new Error("failed to fetch imports");
-      const firstJson = await firstRes.json();
 
       const totalCount = Number(firstJson.totalCount) || 0;
       const totalPages = totalCount ? Math.ceil(totalCount / filters.limit) : 0;
@@ -166,10 +155,11 @@ export function useImportsAggregateStats(filters: Filters) {
         await Promise.all(
           batch.map(async (page) => {
             if (cancelledRef.current) return;
-            const query = buildQuery({ ...baseParams, page });
-            const res = await fetch(`${apiUrl}/imports?${query}`, { signal: abortRef.current?.signal });
-            if (!res.ok) throw new Error("failed to fetch imports");
-            const json = await res.json();
+            const json = await fetchList({
+              ...baseParams,
+              page,
+              signal: abortRef.current?.signal
+            });
             consumeRows(json.rows || []);
           })
         );

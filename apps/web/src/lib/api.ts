@@ -1,9 +1,38 @@
 import { listResponseSchema, detailResponseSchema, featuresSchema } from "./schemas";
+import {
+  getDemoDetail,
+  getDemoFeatures,
+  getDemoList,
+  isDemoModeEnabled
+} from "./demoData";
 
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
+const DEMO_MODE = isDemoModeEnabled();
 
-async function request<T>(path: string): Promise<T> {
-  const res = await fetch(`${API_URL}${path}`);
+function isAbortError(error: unknown) {
+  return typeof error === "object" && error !== null && "name" in error && (error as { name?: string }).name === "AbortError";
+}
+
+async function withDemoFallback<T>(remoteCall: () => Promise<T>, demoCall: () => T): Promise<T> {
+  if (DEMO_MODE) {
+    return demoCall();
+  }
+  try {
+    return await remoteCall();
+  } catch (error) {
+    if (isAbortError(error)) throw error;
+    return demoCall();
+  }
+}
+
+function throwIfAborted(signal?: AbortSignal) {
+  if (signal?.aborted) {
+    throw new DOMException("The operation was aborted.", "AbortError");
+  }
+}
+
+async function request<T>(path: string, signal?: AbortSignal): Promise<T> {
+  const res = await fetch(`${API_URL}${path}`, { signal });
   if (!res.ok) {
     const text = await res.text();
     throw new Error(text || `Request failed: ${res.status}`);
@@ -20,6 +49,7 @@ export async function fetchList(params: {
   orderNumber?: string;
   xmlReturn?: string;
   xmlData?: string;
+  signal?: AbortSignal;
 }): Promise<ReturnType<typeof listResponseSchema.parse>> {
   const query = new URLSearchParams({
     page: String(params.page),
@@ -47,20 +77,39 @@ export async function fetchList(params: {
     });
   }
 
-  const json = await request(`/imports?${query.toString()}`);
+  const { signal, ...demoParams } = params;
+  const json = await withDemoFallback(
+    () => request(`/imports?${query.toString()}`, signal),
+    () => {
+      throwIfAborted(signal);
+      return getDemoList(demoParams);
+    }
+  );
   return listResponseSchema.parse(json);
 }
 
-export async function fetchDetail(rowKey: string) {
-  const json = await request(`/imports/${rowKey}`);
+export async function fetchDetail(rowKey: string, signal?: AbortSignal) {
+  const json = await withDemoFallback(
+    () => request(`/imports/${rowKey}`, signal),
+    () => {
+      throwIfAborted(signal);
+      return getDemoDetail(rowKey);
+    }
+  );
   return detailResponseSchema.parse(json);
 }
 
-export async function fetchFeatures() {
-  const json = await request(`/meta/features`);
+export async function fetchFeatures(signal?: AbortSignal) {
+  const json = await withDemoFallback(
+    () => request(`/meta/features`, signal),
+    () => {
+      throwIfAborted(signal);
+      return getDemoFeatures();
+    }
+  );
   return featuresSchema.parse(json);
 }
 
 export function getApiUrl() {
-  return API_URL;
+  return DEMO_MODE ? "demo://local" : API_URL;
 }

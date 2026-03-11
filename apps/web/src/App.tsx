@@ -97,7 +97,7 @@ export default function App() {
 
   const featuresQuery = useQuery({
     queryKey: ["features"],
-    queryFn: fetchFeatures,
+    queryFn: ({ signal }) => fetchFeatures(signal),
     staleTime: 60_000
   });
 
